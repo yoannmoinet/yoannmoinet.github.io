@@ -70,7 +70,6 @@ footer {
 
 header nav {
   justify-content: center;
-  gap: 0.65rem;
   margin-top: 0.6rem;
   transform: translateY(1.35rem);
 }
@@ -82,10 +81,6 @@ header nav {
   text-decoration: none;
   font-size: 0.95rem;
   box-shadow: 0 3px 12px #0037541a;
-}
-
-.actions a:first-child {
-  color: var(--accent);
 }
 
 .actions a:hover {
@@ -140,7 +135,6 @@ header nav {
 
 .compact nav {
   flex-shrink: 0;
-  gap: 0.5rem;
 }
 
 .compact .actions a {
@@ -154,7 +148,6 @@ header nav {
   .identity { column-gap: 0.5rem; font-size: 1rem; }
   .identity img { width: 2rem; }
   .identity p { font-size: 0.76rem; }
-  .compact nav { flex-direction: column; gap: 0.3rem; text-align: center; }
   .compact .actions a { font-size: 0.8rem; padding: 0.65em 0.8em; }
 }
 

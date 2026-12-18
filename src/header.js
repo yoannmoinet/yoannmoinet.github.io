@@ -15,7 +15,7 @@ identity.append(
 bar.append(identity, header.querySelector('nav').cloneNode(true));
 header.after(bar);
 
-// The buttons extend below the blue background. Wait for them to leave, too.
+// Wait for the resume button to scroll past the top, not just the blue background.
 const observer = new IntersectionObserver(([entry]) => {
   bar.classList.toggle('visible', entry.boundingClientRect.bottom <= 0);
 });
